@@ -1,4 +1,6 @@
 # Handler Interceptor
+![](/path/interceptor.png)
+
 
 핸들러 매핑 역할
 1. URL과 요청정보로부터 컨트롤러 빈을 찾아주기
