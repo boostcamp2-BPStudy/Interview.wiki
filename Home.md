@@ -33,6 +33,9 @@
 ## Database
 - [JDBC, 스프링JDBC](https://github.com/boostcamp2-BPStudy/Interview/wiki/JDBC,-Spring-JDBC)
 
+## 알고리즘
+- [길찾기 (최단거리)](https://github.com/boostcamp2-BPStudy/Interview/wiki/%EC%B5%9C%EB%8B%A8%EA%B1%B0%EB%A6%AC-%EA%B8%B8%EC%B0%BE%EA%B8%B0)
+
 ## 기타
 - [SOAP&REST](https://www.slideshare.net/yjaeseok/soap-rest?next_slideshow=1)
 - [Rest API 제대로 알고 쓰자!](http://meetup.toast.com/posts/92)
