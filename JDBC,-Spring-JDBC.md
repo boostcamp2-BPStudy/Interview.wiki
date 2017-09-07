@@ -1,6 +1,6 @@
 # The Java Database Connectivity (JDBC) API
 
-Java 와 다양한 DB 들의 (데이터베이스 독립적인) 연결을 위한 산업 표준.
+Java 와 다양한 DB 들의 (데이터베이스 독립적인) 연결을 위한 산업 표준.   
 따라서 JDBC에는 구현클래스가 거의 없고 대부분이 인터페이스이다.   
    
 ![](https://www.tutorialspoint.com/jdbc/images/jdbc-architecture.jpg)
