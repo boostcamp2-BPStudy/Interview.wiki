@@ -8,3 +8,7 @@
 
 - 4계층으로 구성\
 응용(Application), 전송(Transport), 인터넷(Internet), 네트워크 인터페이스(Network Access)
+\
+\
+![osi7, tcp/ip](https://mblogthumb-phinf.pstatic.net/20151017_239/madplay_1445013068256akkX9_PNG/OSI7_TCPIP.png?type=w2)
+
