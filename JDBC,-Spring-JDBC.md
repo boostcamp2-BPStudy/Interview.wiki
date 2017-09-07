@@ -2,7 +2,7 @@
 
 Java 와 다양한 DB 들의 (데이터베이스 독립적인) 연결을 위한 산업 표준.
 따라서 JDBC에는 구현클래스가 거의 없고 대부분이 인터페이스이다. 
-
+![](https://www.tutorialspoint.com/jdbc/images/jdbc-architecture.jpg)
 
 ### 기본 구성
 * **DriverManager:** DB 드라이버들을 관리한다.  자바 어플리케이션의 커넥션 요청과 각 DB 드라이버를 연결시킴 (클래스)
@@ -57,7 +57,7 @@ https://www.tutorialspoint.com/jdbc/
 ## 스프링 JDBC
 
 - [스프링 JDBC 소개](https://blog.outsider.ne.kr/882)
-
+![](https://raw.githubusercontent.com/boostcamp2-BPStudy/Interview/master/img/springjdbc1.png)
 
 * JdbcTemplate   
 전형적인 스프링 JDBC 접근방법이고 가장 인기가 좋다. 이 "최저수준"의 접근방법과 다른 접근방법들은 보이지 않게 JdbcTemplate를 사용하고 모든 접근방법은 제너릭과 가변인자같은 Java 5의 지원으로 업데이트되었다.
