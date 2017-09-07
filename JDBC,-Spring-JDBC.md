@@ -54,9 +54,10 @@ Java 와 다양한 DB 들의 (데이터베이스 독립적인) 연결을 위한 
 https://www.tutorialspoint.com/jdbc/
 
 
-# 스프링 JDBC
+## 스프링 JDBC
 
-https://blog.outsider.ne.kr/882
+- [스프링 JDBC 소개](https://blog.outsider.ne.kr/882)
+
 
 * JdbcTemplate   
 전형적인 스프링 JDBC 접근방법이고 가장 인기가 좋다. 이 "최저수준"의 접근방법과 다른 접근방법들은 보이지 않게 JdbcTemplate를 사용하고 모든 접근방법은 제너릭과 가변인자같은 Java 5의 지원으로 업데이트되었다.
