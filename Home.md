@@ -22,6 +22,7 @@
 
 ## 자료구조
 - [LinkedList, Double LinkedList](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5DLinkedList,-Double-Linked-List)
+- [B tree, B+ tree, B* tree](https://github.com/boostcamp2-BPStudy/Interview/wiki/B-tree,-B--tree,-B*-tree)
 
 ## 기타
 - [SOAP&REST](https://www.slideshare.net/yjaeseok/soap-rest?next_slideshow=1)
