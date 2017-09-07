@@ -23,8 +23,29 @@ IP주소와 도메인을 매칭시키는 시스템을 DNS라고 함 \
 인터넷(Internet) : 네트워크 접근 계층의 도움을 받아 데이터를 목적지 호스트까지 전달(라우팅). IP주소 사용.\
 네트워크 접근(Network Access) : 물리적 네트워크를 통한 실제 데이터의 송수신 담당. 물리주소 사용.\
 \
+( **라우팅** : 데이터를 목적지까지 전달하는 일련의 작업을 가리키는 용어로, \
+라우팅에 필요한 정보를 수집하는 작업과 라우팅 정보를 기초로 실제 데이터를 전달하는 작업을 포함 )\
+\
 \
 ![osi7, tcp/ip](https://mblogthumb-phinf.pstatic.net/20151017_239/madplay_1445013068256akkX9_PNG/OSI7_TCPIP.png?type=w2)
 
 
+## TCP, UDP
+![tcp, udp](https://s3.amazonaws.com/oodles-technologies1/blog-images/b9571cd0-b0df-45aa-8388-96f1fba9874b.jpeg)
 
+### TCP
+- 연결이 성공해야 통신 가능 (연결형 프로토콜)
+- 데이터의 경계를 구분하지 않음 (Byte-Stream Service)
+- 신뢰성있는 데이터 전송 (데이터의 재전송 존재)
+- 1:1 (Unicast) 통신
+
+### UDP
+- 연결없이 통신가능 (비연결형 프로토콜)
+- 데이터의 경계 구분 (Datagram Service)
+- 비신뢰성 데이터 전송 (데이터 재전송 없음) -> 하지만 간단하고 빠르다
+- 1:1 (Unicast), 1:다(Broadcast), 다:다(Multicast) 통신
+
+
+#### 신뢰성이 요구되는 어플리케이션에서는 TCP를 사용하고, 간단한 데이터를 빠른 속도로 전송하는 어플리케이션에서는 UDP 사용
+
+#### 공통점 : 포트 번호를 이용하여 주소를 지정, 데이터 오류 검사를 위한 checksum 존재
