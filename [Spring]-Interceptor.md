@@ -1,5 +1,5 @@
 # Handler Interceptor
-![](/path/interceptor.png)
+![](https://github.com/boostcamp2-BPStudy/Interview/blob/master/img/interceptor.png)
 
 
 핸들러 매핑 역할
