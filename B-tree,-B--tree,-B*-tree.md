@@ -9,7 +9,7 @@ problomes of unbalanced tree
 (B는 Balance의 의미이며, leaf node가 한쪽 방향으로 쏠리는(skewed) 현상이 적음) 
 - 한 노드에 여러개의 엔트리를 포함할 수 있는 트리
 - self-balancing tree (트리의 균형을 자동으로 맞춘다.)
-- 시간 복잡도 : `항상 O(logN)
+- 시간 복잡도 : `항상 O(logN)`
 
 ### 장/단점
 **장점**
