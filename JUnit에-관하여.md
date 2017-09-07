@@ -1,9 +1,4 @@
----
-layout: post
-title: 02-프로젝트-JUnit 관련
-tags: bookclips JUnit 
-categories: 프로젝트 bookclips
----    
+
 
 
 jsp 및 spring 개발을 할때마다  front-end와 back-end의 테스트를 동시에 진행해왔습니다.      다들 이렇게 진행하는 줄 알았고 테스트라는 것에 크게 관심이 없었기 때문에 돌아가기만 하면 IDE를 끄고 다른일을 하곤 했습니다. 그러던 중 토비의 스프링에서 Junit을 알게되었고 이를 통해 back-end 테스트와 front-end 테스트를 분리하여 진행할 수 있다는걸 배웠습니다.   
