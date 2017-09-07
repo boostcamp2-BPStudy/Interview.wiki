@@ -51,6 +51,7 @@
 ## clear
 1. head remove를 실행한다. (빌때까지)
 
+---
 
 # Double Linked List 
 위에 나오는 단순 linkedlist는 다음 노드에 대한 참조만 가지고 있어서 `단방향` 탐색밖에 못한다.
