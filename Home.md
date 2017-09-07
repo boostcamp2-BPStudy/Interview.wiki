@@ -26,6 +26,10 @@
 - [Heap](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-Heap)
 - [red-black tree](http://thesoul214.tistory.com/113)
 - [AVL tree](http://blog.naver.com/wpdls6012/220481421632)
+
+## OS
+- [커널 스레드, 유저 스레드](https://m.blog.naver.com/PostView.nhn?blogId=cmw1728&logNo=220475950348&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+
 ## 기타
 - [SOAP&REST](https://www.slideshare.net/yjaeseok/soap-rest?next_slideshow=1)
 - [Rest API 제대로 알고 쓰자!](http://meetup.toast.com/posts/92)
