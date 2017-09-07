@@ -1,4 +1,5 @@
-# Handler Interceptor
+# 핸들러인터셉터와 필터
+
 ![](https://github.com/boostcamp2-BPStudy/Interview/blob/master/img/interceptor.png)
 
 
@@ -25,8 +26,22 @@ DispatcherServlet이 컨트롤러를 호출하기 전과 후에 요청과 응답
 
 * 핸들러 인터셉터는 기본적으로 핸들러 매핑단위로 등록된다.
 
+## 필터란?
+* `init()`
+    * 필터 인스턴스 초기화
+* `public void doFilter(ServletRequest request, ServletResponse response, ilterChain chain) throws IOException, ServletException {
+    // 전처리
+    chain.doFilter(request, response);
+    // 후처리
+}
+    `
+    * 전/후 처리
+* `destroy()`
+    * 필터 인스턴스종료
 
 ## 핸들러인터셉터와 서블릿필터
+![](https://github.com/boostcamp2-BPStudy/Interview/blob/master/img/inter_filter.png)
+
 * 핸들러인터셉터와 서블릿필터는 기능와 용도가 비슷하다.
 * 서블릿필터
     * web.xml에 별도 등록해야 한다. 
