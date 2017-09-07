@@ -14,7 +14,7 @@
 ## WEB
 - [Model1, Model2, MVC](https://github.com/boostcamp2-BPStudy/Interview/wiki/Model1,-Model2,-MVC)
 - [JSP 발전과정 및 MVC](https://github.com/boostcamp2-BPStudy/Interview/wiki/JSP-%EB%B0%9C%EC%A0%84%EA%B3%BC%EC%A0%95-%EB%B0%8F-MVC)    
-
+- [JSP, Servlet 동작 원리, 생명주기](https://github.com/boostcamp2-BPStudy/Interview/wiki/JSP,-Servlet-%EB%8F%99%EC%9E%91-%EA%B5%AC%EC%A1%B0,-%EC%83%9D%EB%AA%85-%EC%A3%BC%EA%B8%B0)
 
 ## Network
 - [TCP, UDP](https://github.com/boostcamp2-BPStudy/Interview/wiki/TCP,-UDP)
