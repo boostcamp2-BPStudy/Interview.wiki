@@ -27,3 +27,4 @@
 ## 기타
 - [SOAP&REST](https://www.slideshare.net/yjaeseok/soap-rest?next_slideshow=1)
 - [jsp 제대로 알고 쓰자!](http://meetup.toast.com/posts/92)
+- [서비스에서 인터페이스를 사용하나?](http://blog.fupfin.com/?p=81)
