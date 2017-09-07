@@ -24,7 +24,7 @@
      노드의 i번째 엔트리의 값은 그 노드의 i+1번째 subtree의 모든 엔트리 값보다 작다. 
  7) 모든 리프 노드들은 같은 depth를 가진다.
  8) 내부의 엔트리는 항상 정렬된 상태로 유지된다.
-
+![](http://postfiles2.naver.net/MjAxNzA0MjVfMTE4/MDAxNDkzMTEzMjM1NDQ0.slzPjRpao_nfYHeGp7ERbEOaycD_5t5B-Fb-cDMET88g.ZcbzK-emFUFBXez8z7MVAUhwym3biUJnrslRnCwHxgUg.PNG.take_her_to_the_moon/image.png?type=w966)
 # B+ tree
 
 # B* tree
