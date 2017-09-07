@@ -58,6 +58,8 @@
 
 double linked list는 다음 노드와, 이전 노드 참조하여 `양방향`탐색이 가능하도록하여 `검색속도를 향상`시킬 수 있다.
 
+![](http://cfile25.uf.tistory.com/image/276F30345347E6B013C426)
+
 ### 단순 연결 리스트 
 - 다음 노드에 대한 참조만 가지고 있어서 `단방향` 탐색(순차 탐색)
 - 검색하는 데이터가 리스트의 뒷 부분에 위치할 경우 순차 탐색
@@ -79,6 +81,7 @@ double linked list는 다음 노드와, 이전 노드 참조하여 `양방향`�
 1. 새로운 노드의 next -> 첫번째 노드 
 2. 첫번째 노드의 prev -> 새로운 노드
 3. head -> 새로운 노드
+![](http://cfile7.uf.tistory.com/image/27029F355347E6342A7AF9)
 
 ## insert
 1. i+1번째에 노드 삽입
@@ -86,11 +89,13 @@ double linked list는 다음 노드와, 이전 노드 참조하여 `양방향`�
 3. 새로운 노드 prev -> i 번째 노드
 4. i+2 번째 노드 prev -> 새로운 노드
 5. 새로운 노드 next -> i+2번째 노드
+![](http://cfile6.uf.tistory.com/image/2544464C5347DFB11A6F37)
 
 ## head remove
 1. head -> 두번째 노드
 2. 두번째 노드 prev -> null
 3. 첫번째 노드 삭제
+![](http://cfile7.uf.tistory.com/image/25671A4F5347E55326ADA4)
 
 ## remove
 1. i+1번째 노드 삭제
@@ -98,3 +103,4 @@ double linked list는 다음 노드와, 이전 노드 참조하여 `양방향`�
 3. i번째 노드 next -> remove 노드 next
 4. i+2번째 노드 prev -> remove 노드의 prev
 5. i+1번째 노드 삭제
+![](http://cfile27.uf.tistory.com/image/2603A0355347EA330E6351)
