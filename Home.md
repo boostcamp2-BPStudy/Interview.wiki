@@ -30,6 +30,9 @@
 ## OS
 - [커널 스레드, 유저 스레드](https://m.blog.naver.com/PostView.nhn?blogId=cmw1728&logNo=220475950348&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
 
+## Database
+- [JDBC, 스프링JDBC](https://github.com/boostcamp2-BPStudy/Interview/wiki/JDBC,-Spring-JDBC)
+
 ## 기타
 - [SOAP&REST](https://www.slideshare.net/yjaeseok/soap-rest?next_slideshow=1)
 - [Rest API 제대로 알고 쓰자!](http://meetup.toast.com/posts/92)
