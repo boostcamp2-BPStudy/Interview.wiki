@@ -14,3 +14,4 @@
 - [JSP 발전과정 및 MVC](https://github.com/boostcamp2-BPStudy/Interview/wiki/JSP-%EB%B0%9C%EC%A0%84%EA%B3%BC%EC%A0%95-%EB%B0%8F-MVC)    
 ## Network
 - [TCP, UDP](https://github.com/boostcamp2-BPStudy/Interview/wiki/TCP,-UDP)
+- [[HTTP] 기본](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5BHTTP%5D-%EA%B8%B0%EB%B3%B8)
