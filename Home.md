@@ -24,6 +24,7 @@
 - [LinkedList, Double LinkedList](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5DLinkedList,-Double-Linked-List)
 - [B tree, B+ tree, B* tree](https://github.com/boostcamp2-BPStudy/Interview/wiki/B-tree,-B--tree,-B*-tree)
 - [Heap](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5B%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%5D-Heap)
+- [red-black tree](http://thesoul214.tistory.com/113)
 ## 기타
 - [SOAP&REST](https://www.slideshare.net/yjaeseok/soap-rest?next_slideshow=1)
 - [Rest API 제대로 알고 쓰자!](http://meetup.toast.com/posts/92)
