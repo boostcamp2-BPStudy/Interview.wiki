@@ -10,14 +10,14 @@
 * 5xx : 서버 오류
 
 ### HTTP method
-OPTIONS : 요청 URI에서 사용할 수 있는 Method를 물어본다
-GET : 요청 URI의 정보를 가져온다.
-HEAD : GET 요청에서 body는 제외하고 헤더만 가져온다.
-POST : 요청 URI의 리소스의 새로운 정보를 보낸다.
-PUT : 요청 URI에 저장될 정보를 보낸다.
-DELETE : 요청 URI의 리소스를 삭제한다.
-TRACE : 보낸 메시지를 다시 돌려보낸다.
-CONNECT : 프록시에 사용하기 위해 예약된 메서드이다.
+* OPTIONS : 요청 URI에서 사용할 수 있는 Method를 물어본다
+* GET : 요청 URI의 정보를 가져온다.
+* HEAD : GET 요청에서 body는 제외하고 헤더만 가져온다.
+* POST : 요청 URI의 리소스의 새로운 정보를 보낸다.
+* PUT : 요청 URI에 저장될 정보를 보낸다.
+* DELETE : 요청 URI의 리소스를 삭제한다.
+* TRACE : 보낸 메시지를 다시 돌려보낸다.
+* CONNECT : 프록시에 사용하기 위해 예약된 메서드이다.  
 [공식 스펙](https://tools.ietf.org/html/rfc2616#section-9.1)
 
 ### 요청 해더 (request header)
