@@ -7,7 +7,7 @@
 - [Annotation에 관하여](https://github.com/boostcamp2-BPStudy/Interview/wiki/Annotation%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC) 
 
 ## Spring
-- [Interceptor](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5BSpring%5D-Interceptor)
+- [Interceptor](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5BSpring%5D-Interceptor-&-Filter)
 - [AOP](https://github.com/boostcamp2-BPStudy/Interview/wiki/%5BSpring%5D-AOP)        
   
 
