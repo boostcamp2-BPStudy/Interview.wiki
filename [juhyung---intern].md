@@ -310,3 +310,64 @@ feature list
 * 구체적이고 심플한 feature list작성
 	* 기능, 이름, 설명,issue 포함
 * 시스템 구상도
+
+
+
+
+# feature list
+> 주요 요구사항을 바탕으로 feature list 작성
+
+### 요청처리
+
+1. 받는 요청은 body에  jwt형태(여러 api호출도 한번의 호출로 통합)
+2. jwt형태의  body를 다시  url 형태로 복구
+3. 요청에 대한 알맞은 데이터를  response body에  jwt형태로 반환
+
+   jwt예시
+   ```json
+   {"target" : " [
+   	{"url" : "http://tv.naver.com/top100", "method" : "get"},	
+   	{"url" : "http://tv.naver.com/video/3", "method" : "post", "body" : "bodyString"}
+   ]"}
+   // 2,3번 라인을 각각  jwt로 만든다.
+   {"target" " [
+   	{"jwt" : "aaaa.bbbb.cccc"},	
+   	{"jwt" : "hhhhh.ppppppp.sssss"}
+   ]"}
+   ```
+
+### 캐싱
+> 캐싱 할 데이터
+> * url, response data
+> * meta deta(refresh time, created time, 데이터 사용률(요청률), 실패횟수(?))
+> [브라우저 cache](https://tomayko.com/blog/2008/things-caches-do)
+> [스쿼드-proxy관련 오픈소스](https://github.com/Yongdae-Kim/HowToUseSquid)
+
+캐싱 방법
+   local cache(memory)과 remote storage의 2 단계
+   * local cache(memory) : key - value형태로  url - response를 저장(java의 hashMap 또는  redis를 이용)
+     1. refresh에 대한 고려를 하지않는  LRU형식의 캐싱
+     2. 일정 주기마다  remote storage에서 높은 요청률을 가진 데이터를 저장
+     **issue** : 1, 2번을 고려하여 두 종류의 캐싱을 할지 memory size등을 고려하여 하나만을 선택할지
+   - OwFS와 HDFS중에 한가지를 선택
+     - OwFS를 쓸 수 없는 상황인것 같아  HDFS를 쓸 예정
+     - 일정한 주기(refresh time)마다 데이터를 갱신(remote storage는 삭제에 대해서는 고려하지 않음)
+1.  meta data관리
+	*  **issue** : *어떻게 관리를....잘 모르겠습니다.*
+	1. remote storage의 메모리에 hash나  tree형태로 가지고 있어서 refresh time마다 새로 갱신
+	2. meta data만 관리하는 서버를 따로 두어 관리
+2. url이  memory와 remote storage에 있는지 탐색
+	* memory에서  miss가 발생하면  remote storage를 탐색
+3. 캐싱되어 있지 않은 요청은  service server에 요청(cache miss)
+4. refresh시간이 되었을 때 service server 요청하여 데이터 갱신
+
+### 서킷브레이커
+
+1. service 서버로의 요청이 실패했을 경우 해당 url 실패횟수를 증가
+   * 성공시 실패횟수 초기화
+   * **issue** : semaphore를 사용?
+2. serice 서버로의 요청-응답 대기 시간이 일정 시간보다 길어지면 이상 감지
+3. 일정 실패 횟수를 넘어가면 장애로 판단
+   * 더 이상  service 서버로 요청 X
+   * remote storage에 있는 데이터로 응답
+   * 장애 알림
